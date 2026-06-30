@@ -35,7 +35,7 @@ export default function Home() {
   const handleLoadMore = () => setVisibleCount(prev => prev + 8);
 
   return (
-    <main className="min-h-screen bg-gray-51 px-4 py-6 md:px-8">
+    <main className="min-h-screen bg-gray-52 px-4 py-6 md:px-8">
       <div className="max-w-7xl mx-auto">
         <header className="mb-6">
           <h1 className="text-3xl font-bold text-gray-900">
